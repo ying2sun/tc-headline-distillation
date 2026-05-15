@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "size": 20,
+  "total_corpus_size": 106,
+  "article_ids": [
+    "c5c15ba83592",
+    "1f8c16c39abd",
+    "0dc0e077064c",
+    "e8145af1c864",
+    "5390f1802d3b",
+    "4682ad4ed544",
+    "37a9e073d30d",
+    "247f4097bd0a",
+    "1d592183ef8a",
+    "cea2c62e50fc",
+    "b2389a5e5dff",
+    "1b8069471781",
+    "b8151a1e41bd",
+    "86ee87251adf",
+    "11c6b2165d11",
+    "35dfe3ce6a46",
+    "42c88bff2e6d",
+    "a4771a5a7dfc",
+    "bc3c66eabeb6",
+    "b3f31fea1943"
+  ],
+  "created_at": "2026-04-16T03:59:08.082949+00:00",
+  "rubric_version": "v1"
+}

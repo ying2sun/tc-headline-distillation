@@ -1,0 +1,65 @@
+{
+  "_description": "Fixed translation rules. These are HARD CONSTRAINTS, not suggestions.",
+  "person_names": {
+    "Donald Trump": "特朗普",
+    "Volodymyr Zelenskyy": "澤連斯基",
+    "Keir Starmer": "施紀賢"
+  },
+  "title_rules": {
+    "Donald Trump": "內文中固定使用「美國總統特朗普」或「總統特朗普」。嚴禁出現「前總統」字眼。"
+  },
+  "place_names": {
+    "San Francisco": "三藩市",
+    "San Diego": "聖地牙哥",
+    "Gaza": "加沙",
+    "Strait of Hormuz": "霍爾木茲海峽"
+  },
+  "terms": {
+    "Artificial Intelligence": "人工智能",
+    "inflation": "通脹",
+    "federal reserve": "美聯儲",
+    "Costco": "Costco (不翻譯，保留原文)"
+  },
+  "us_state_names": {
+    "Alabama": "阿拉巴馬州",
+    "Arizona": "亞利桑那州",
+    "Arkansas": "阿肯色州",
+    "Colorado": "科羅多州",
+    "Connecticut": "康涅狄格州",
+    "Delaware": "特拉華州",
+    "Florida": "佛羅里達州",
+    "Georgia": "喬治亞州",
+    "Idaho": "愛達荷州",
+    "Illinois": "伊利諾州",
+    "Iowa": "愛荷華州",
+    "Indiana": "印第安納州",
+    "Kansas": "堪薩斯州",
+    "Kentucky": "堪薩斯州",
+    "Louisiana": "路易斯安那州",
+    "Massachusetts": "麻薩諸塞州",
+    "Maryland": "馬里蘭州",
+    "Maine": "緬因州",
+    "Michigan": "密西根州",
+    "Minnesota": "明尼蘇達州",
+    "Missouri": "密蘇里州",
+    "Mississippi": "密西西比州",
+    "North Carolina": "北卡羅來納州",
+    "Nebraska": "內布拉斯加州",
+    "New Hampshire": "新罕布什爾州",
+    "New Jersey": "新澤西州",
+    "New Mexico": "新墨西哥州",
+    "New Orleans": "紐奧良",
+    "New York": "紐約州",
+    "Ohio": "俄亥俄州",
+    "Oklahoma": "俄克拉荷馬州",
+    "Oregon": "俄勒岡州",
+    "Pennsylvania": "賓夕法尼亞州",
+    "South Carolina": "南卡羅來納州",
+    "Tennessee": "田納西州",
+    "Texas": "德州",
+    "Vermont": "佛蒙特州",
+    "Virginia": "維珍尼亞州",
+    "Wisconsin": "威斯康辛州",
+    "Wyoming": "懷俄明州"
+  }
+}
